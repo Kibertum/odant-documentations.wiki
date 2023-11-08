@@ -4,7 +4,10 @@ class OdantHost
 class OdantBase (OdantHost)
 объект соответствует базе расположенной на хосте
 
-class OdantObject(OdantBase)
+
+class OdantClass(OdantBase)
+
+class OdantObject(OdantClass)
 объект соответствует одантобъекту
 
 oid - обязательное поле, идентификатор объекта
